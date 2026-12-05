@@ -689,6 +689,7 @@ function confirmLogout() {
 }
 
 function showScreen(screenId) {
+  window.scrollTo(0, 0);
   const screens = [
     "loginScreen",
     "mfaScreen",
