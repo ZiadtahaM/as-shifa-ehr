@@ -1211,7 +1211,7 @@ nav button.active {
     transition: transform .22s ease; overflow-y: auto;
   }
   .dashboard-layout .side.open, .version-shell .side.open { transform: none; }
-  .side-title, .secure-card { display: block; }
+  .secure-card { display: block; }
   .nav-scrim { position: fixed; inset: 0; background: rgba(8,20,48,.45); z-index: 55; opacity: 0; pointer-events: none; transition: opacity .2s; }
   .nav-scrim.show { opacity: 1; pointer-events: auto; }
   .main, .version-main { padding: 18px 16px 26px; }
