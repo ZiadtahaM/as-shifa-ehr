@@ -1222,3 +1222,9 @@ nav button.active {
   h1 { font-size: 26px; }
   .logout { margin-top: 18px; }
 }
+
+/* Sidebar brand block: keep the title and subtitle from colliding */
+.side-logo { align-items: flex-start; }
+.side-title { min-width: 0; }
+.side-title span { font-size: 17px; line-height: 1.2; }
+.side-title small { line-height: 1.4; margin-top: 6px; }
