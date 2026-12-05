@@ -1229,3 +1229,13 @@ nav button.active {
 .side-title { min-width: 0; }
 .side-title span { font-size: 17px; line-height: 1.2; }
 .side-title small { line-height: 1.4; margin-top: 6px; }
+
+/* Mobile: stack record header and action footer */
+@media (max-width: 700px) {
+  .patient-header { flex-direction: column; gap: 14px; }
+  .updated-box { width: 100%; text-align: left; }
+  .footer-actions { flex-direction: column; align-items: stretch; gap: 12px; }
+  .footer-actions > div { flex-wrap: wrap; gap: 10px; }
+  .footer-actions .access-note, .access-note { font-size: 12px; }
+  .record-top, .top-bar { flex-wrap: wrap; gap: 10px; }
+}
