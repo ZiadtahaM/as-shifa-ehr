@@ -1204,7 +1204,16 @@ nav button.active {
     min-height: 0;
     border-radius: 14px;
   }
-  .dashboard-layout .side, .version-shell .side { display: none !important; }
+  .dashboard-layout .side, .version-shell .side {
+    display: block !important;
+    position: fixed; top: 0; left: 0; height: 100%; width: 240px;
+    z-index: 60; transform: translateX(-102%);
+    transition: transform .22s ease; overflow-y: auto;
+  }
+  .dashboard-layout .side.open, .version-shell .side.open { transform: none; }
+  .side-title, .secure-card { display: block; }
+  .nav-scrim { position: fixed; inset: 0; background: rgba(8,20,48,.45); z-index: 55; opacity: 0; pointer-events: none; transition: opacity .2s; }
+  .nav-scrim.show { opacity: 1; pointer-events: auto; }
   .main, .version-main { padding: 18px 16px 26px; }
   header { margin-bottom: 20px; gap: 10px; flex-wrap: wrap; }
   .dash-cards { grid-template-columns: 1fr; }

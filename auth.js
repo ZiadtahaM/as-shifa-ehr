@@ -787,7 +787,26 @@ function hideMFAError() {
 
 function toggleSidebar(containerId) {
   const container = document.getElementById(containerId);
-  if (container) container.classList.toggle("collapsed");
+  if (!container) return;
+  if (window.matchMedia("(max-width: 700px)").matches) {
+    const side = container.querySelector(".side");
+    if (side) side.classList.toggle("open");
+    let scrim = document.getElementById("navScrim");
+    if (!scrim) {
+      scrim = document.createElement("div");
+      scrim.id = "navScrim";
+      scrim.className = "nav-scrim";
+      scrim.onclick = () => {
+        const s = container.querySelector(".side");
+        if (s) s.classList.remove("open");
+        scrim.classList.remove("show");
+      };
+      document.body.appendChild(scrim);
+    }
+    scrim.classList.toggle("show", !!(side && side.classList.contains("open")));
+  } else {
+    container.classList.toggle("collapsed");
+  }
   refreshIcons();
 }
 
