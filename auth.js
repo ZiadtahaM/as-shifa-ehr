@@ -134,6 +134,13 @@ function showDashboard() {
   }
 
   setActiveMenu("Dashboard");
+  if (currentUser.role !== "patient") {
+    const ids = currentUser.patientIds || [];
+    const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+    set("sumPatients", ids.length);
+    set("sumAppts", appointments.filter(a => ids.includes(a.patientId)).length);
+    set("sumRx", prescriptions.filter(r => ids.includes(r.patientId)).length);
+  }
   refreshIcons();
 }
 
