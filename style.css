@@ -1188,3 +1188,8 @@ nav button.active {
 .top-bar .actions button:first-child {
   display: none;
 }
+
+/* Demo build ribbon */
+.demo-ribbon{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;
+  color:#8a4b00;background:#fff4e0;border:1px solid #ffd9a0;border-radius:999px;padding:5px 12px;margin-bottom:14px}
+@media (max-width:520px){.demo-ribbon{font-size:10px;padding:4px 10px}}

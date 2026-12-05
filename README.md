@@ -1,5 +1,19 @@
 # As-Shifa Clinical EHR & Hospital Management System
 
+**Live demo:** https://ziadtaham.github.io/as-shifa-ehr/
+
+A front-end demo of a clinical EHR interface: role-based screens for doctors, nurses, admins, receptionists and patients. Everything runs in the browser with in-memory/localStorage sample data, so there is no backend, no real authentication and no real patient data. The patients, staff and appointments are fictional.
+
+### Demo accounts
+
+| Role | Username | Password | MFA code |
+| :--- | :--- | :--- | :--- |
+| Doctor | `ahmed` | `1234` | `123456` |
+| Nurse | `noura` | `1234` | `123456` |
+| Admin | `admin` | `admin` | `123456` |
+| Patient | `maryam` | `1234` | not required |
+
+The login screen also has one-click demo buttons, so you can skip typing.
 
 ## Visual Preview
 
@@ -8,7 +22,7 @@
 </div>
 
 
-Clinical electronic health record (EHR) and hospital administration application featuring role-based access control (RBAC), multi-factor authentication, and immutable clinical record version history.
+A front-end EHR and hospital administration demo: role-based screens for five staff/patient roles, a simulated MFA step, and append-only clinical record history kept in the browser.
 
 ```mermaid
 graph TD
@@ -37,10 +51,10 @@ As-Shifa (الشفا) is engineered to solve clinical workflow coordination and 
 
 ### Key Capabilities
 
-- **Multi-Factor Authentication (MFA)**: Time-limited one-time password (OTP) verification for clinical staff with automated session countdowns.
-- **Medical Record Versioning**: Every diagnostic modification creates an immutable snapshot recording the diagnosing physician, timestamp, and clinical notes.
+- **Simulated MFA step**: a one-time-code screen for clinical staff with a session countdown. The code is fixed and shown on screen; it is a UI flow, not real authentication.
+- **Record versioning (in-browser)**: editing a diagnosis appends a version entry with the physician name, timestamp and notes. The history is append-only in the UI and stored in localStorage, so it resets when browser storage is cleared.
 - **Prescription Tracking**: Active pharmacological schedule management linking patient identifiers with dosage frequencies and administration guidelines.
-- **Scheduling Workflow**: Real-time triage of pending and confirmed appointments across clinical staff.
+- **Scheduling screens**: pending and confirmed appointments across clinical staff, from the sample dataset.
 
 ## Technology Stack
 
